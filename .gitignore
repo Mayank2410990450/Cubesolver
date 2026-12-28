@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+*.exe
+*.o
+*.obj
+rubiks_cube_solver
+
+# Generated pattern database files (large binary)
+*.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
