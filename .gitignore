@@ -6,7 +6,8 @@ build/
 rubiks_cube_solver
 
 # Generated pattern database files (large binary)
-*.txt
+cornerDepth*.txt
+*.pdb
 
 # IDE / OS files
 .vscode/
